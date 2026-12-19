@@ -1,0 +1,1129 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LouiVs Kim (Mr.K) — Official Archive</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;900&family=Noto+Sans+KR:wght@300;400;500;700;900&family=Noto+Serif+KR:wght@400;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['"Cinzel"', 'serif'],
+            sans: ['"Noto Sans KR"', 'sans-serif'],
+            serif: ['"Noto Serif KR"', 'serif'],
+          },
+          colors: {
+            noir: {
+              950: '#070709',
+              900: '#0e0e12',
+              800: '#16161d',
+              700: '#22222c',
+            },
+            gold: {
+              300: '#f3d285',
+              400: '#e2b755',
+              500: '#c99733',
+              600: '#a17520',
+            },
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    html {
+      scroll-behavior: smooth;
+      background-color: #070709;
+      color: #f3f4f6;
+    }
+
+    body {
+      background-image:
+        radial-gradient(circle at 15% 10%, rgba(201, 151, 51, 0.08), transparent 35%),
+        radial-gradient(circle at 85% 30%, rgba(201, 151, 51, 0.06), transparent 40%),
+        radial-gradient(circle at 50% 85%, rgba(255, 255, 255, 0.03), transparent 45%);
+      background-attachment: fixed;
+    }
+
+    /* 미세한 럭셔리 모노그램/다이아몬드 패턴 */
+    .noir-pattern {
+      background-image:
+        linear-gradient(45deg, rgba(226, 183, 85, 0.03) 25%, transparent 25%),
+        linear-gradient(-45deg, rgba(226, 183, 85, 0.03) 25%, transparent 25%),
+        linear-gradient(45deg, transparent 75%, rgba(226, 183, 85, 0.03) 75%),
+        linear-gradient(-45deg, transparent 75%, rgba(226, 183, 85, 0.03) 75%);
+      background-size: 36px 36px;
+      background-position: 0 0, 0 18px, 18px -18px, -18px 0;
+    }
+
+    .gold-gradient-text {
+      background: linear-gradient(135deg, #f7e1a5 0%, #e2b755 45%, #a17520 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .glass-noir {
+      background: rgba(14, 14, 18, 0.82);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(226, 183, 85, 0.16);
+    }
+
+    /* 괄호 해설 토글 */
+    .hide-annotations .lyric-note {
+      display: none;
+    }
+
+    /* 챕터 카드 전환 */
+    .fade-in {
+      animation: fadeIn 0.35s ease;
+    }
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(8px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* 커스텀 스크롤바 */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #070709;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #2b261b;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #c99733;
+    }
+  </style>
+</head>
+<body class="font-sans antialiased selection:bg-gold-500/30 selection:text-gold-300">
+
+  <!-- 상단 네비게이션 -->
+  <header class="sticky top-0 z-50 border-b border-gold-500/15 bg-noir-950/85 backdrop-blur-md">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
+      <a href="#top" class="flex items-center gap-3 group">
+        <div class="w-9 h-9 rounded-full border border-gold-400/50 bg-noir-800 flex items-center justify-center shadow-[0_0_15px_rgba(226,183,85,0.2)] group-hover:border-gold-300 transition">
+          <span class="font-display font-black text-gold-400 text-sm tracking-tight">LK</span>
+        </div>
+        <div class="leading-tight">
+          <div class="font-display font-bold text-white text-sm sm:text-base tracking-widest">LouiVs Kim</div>
+          <div class="text-[10px] text-gold-400/80 tracking-[0.22em] uppercase">Mr.K • LG Archive</div>
+        </div>
+      </a>
+
+      <nav class="flex items-center gap-1 sm:gap-2">
+        <a href="#profile" class="nav-link px-3 sm:px-4 py-2 rounded-lg text-xs sm:text-sm font-medium text-neutral-300 hover:text-gold-300 hover:bg-white/5 transition">
+          정보
+        </a>
+        <a href="#discography" class="nav-link px-3 sm:px-4 py-2 rounded-lg text-xs sm:text-sm font-medium text-neutral-300 hover:text-gold-300 hover:bg-white/5 transition">
+          노래
+        </a>
+        <a href="#novel" class="nav-link px-3 sm:px-4 py-2 rounded-lg text-xs sm:text-sm font-medium text-neutral-300 hover:text-gold-300 hover:bg-white/5 transition">
+          소설
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- 히어로 섹션 -->
+  <section id="top" class="relative noir-pattern border-b border-gold-500/15 overflow-hidden">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-16 sm:py-24 relative z-10">
+      <div class="max-w-3xl">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-gold-400/30 bg-gold-500/10 text-gold-300 text-xs tracking-widest uppercase mb-6">
+          <span class="w-1.5 h-1.5 rounded-full bg-gold-400"></span>
+          Chicago Legend Gangster • FM Project
+        </div>
+        <h1 class="font-display text-4xl sm:text-6xl font-black tracking-tight leading-none mb-4">
+          <span class="gold-gradient-text">LouiVs Kim</span>
+        </h1>
+        <p class="font-display text-lg sm:text-2xl text-neutral-300 tracking-widest mb-6">
+          AKA <span class="text-white font-bold">Mr.K</span> / <span class="text-gold-400">LG (Legend Gangster)</span>
+        </p>
+        <p class="text-neutral-400 text-sm sm:text-base leading-relaxed max-w-2xl mb-8">
+          시카고의 전설 GD·BD의 대표 갱스터에서, 어머니를 찾기 위해 한국으로 돌아온 남자.
+          프로필과 연대기, 두 곡의 공식 트랙 전체 가사와 해설, 그리고 <span class="text-neutral-200 font-medium">FM PROJECT : Mr.K의 모험</span> 전편을 한곳에 담았습니다.
+        </p>
+        <div class="flex flex-wrap gap-3">
+          <a href="#profile" class="px-5 py-2.5 rounded-xl bg-gradient-to-r from-gold-600 via-gold-500 to-gold-400 text-noir-950 font-bold text-sm hover:brightness-110 transition shadow-lg shadow-gold-500/20">
+            프로필 & 연대기
+          </a>
+          <a href="#discography" class="px-5 py-2.5 rounded-xl border border-gold-500/40 bg-noir-900/80 text-gold-300 font-medium text-sm hover:bg-gold-500/10 transition">
+            전체 가사 보기
+          </a>
+          <a href="#novel" class="px-5 py-2.5 rounded-xl border border-white/15 bg-noir-900/80 text-neutral-200 font-medium text-sm hover:bg-white/5 transition">
+            FM PROJECT 소설 읽기
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main class="max-w-6xl mx-auto px-4 sm:px-6 py-14 space-y-24">
+
+    <!-- ==================== 섹션 1: 정보 ==================== -->
+    <section id="profile" class="scroll-mt-24">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2 mb-8 border-b border-gold-500/15 pb-4">
+        <div>
+          <span class="font-display text-xs tracking-[0.25em] text-gold-400 uppercase">Section 01</span>
+          <h2 class="text-2xl sm:text-3xl font-black text-white mt-1">정보 <span class="font-display text-lg text-neutral-500 font-semibold ml-1">PROFILE &amp; TIMELINE</span></h2>
+        </div>
+        <p class="text-xs text-neutral-400">기본 프로필 및 나이별 연대기</p>
+      </div>
+
+      <!-- 기본 프로필 카드 -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 mb-12">
+        <div class="glass-noir rounded-2xl p-5">
+          <div class="text-[11px] uppercase tracking-widest text-gold-400 mb-1">이름</div>
+          <div class="text-lg font-bold text-white">LouiVs Kim</div>
+        </div>
+        <div class="glass-noir rounded-2xl p-5">
+          <div class="text-[11px] uppercase tracking-widest text-gold-400 mb-1">별명</div>
+          <div class="text-lg font-bold text-white">LG <span class="text-sm font-normal text-neutral-400">(Legend Gangster / 원문: Lengend Ganster)</span></div>
+        </div>
+        <div class="glass-noir rounded-2xl p-5">
+          <div class="text-[11px] uppercase tracking-widest text-gold-400 mb-1">출신</div>
+          <div class="text-lg font-bold text-white">시카고, 한국</div>
+        </div>
+        <div class="glass-noir rounded-2xl p-5">
+          <div class="text-[11px] uppercase tracking-widest text-gold-400 mb-1">직업</div>
+          <div class="text-lg font-bold text-white">GD</div>
+        </div>
+        <div class="glass-noir rounded-2xl p-5">
+          <div class="text-[11px] uppercase tracking-widest text-gold-400 mb-1">선호 아이템</div>
+          <div class="text-lg font-bold text-white">루이 비통, Kangol 모자</div>
+        </div>
+        <div class="glass-noir rounded-2xl p-5 md:col-span-2 lg:col-span-1">
+          <div class="text-[11px] uppercase tracking-widest text-gold-400 mb-1">진행 프로젝트</div>
+          <div class="text-sm font-semibold text-white leading-relaxed">
+            Find Mother Project (FM project)
+            <span class="block text-xs font-normal text-neutral-400 mt-0.5">FM project라는 한 프로그램에 나타나 한국에 유명해져 엄마를 찾으려 함</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- 연대기 타임라인 -->
+      <div class="glass-noir rounded-3xl p-6 sm:p-8">
+        <h3 class="text-lg font-bold text-gold-300 mb-6 flex items-center gap-2">
+          <span class="w-2 h-2 rounded-full bg-gold-400"></span>
+          나이별 연대기 타임라인
+        </h3>
+        <div id="timeline-container" class="relative border-l border-gold-500/30 ml-3 sm:ml-4 space-y-6">
+          <!-- JS로 렌더링 -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 섹션 2: 노래 ==================== -->
+    <section id="discography" class="scroll-mt-24">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8 border-b border-gold-500/15 pb-4">
+        <div>
+          <span class="font-display text-xs tracking-[0.25em] text-gold-400 uppercase">Section 02</span>
+          <h2 class="text-2xl sm:text-3xl font-black text-white mt-1">노래 <span class="font-display text-lg text-neutral-500 font-semibold ml-1">DISCOGRAPHY</span></h2>
+        </div>
+
+        <!-- 괄호 해설 토글 -->
+        <button
+          id="toggle-annotations-btn"
+          type="button"
+          class="inline-flex items-center gap-2 px-4 py-2 rounded-xl border border-gold-500/40 bg-gold-500/10 text-gold-300 text-xs sm:text-sm font-medium hover:bg-gold-500/20 transition self-start sm:self-auto"
+        >
+          <span id="toggle-dot" class="w-2 h-2 rounded-full bg-gold-400"></span>
+          <span id="toggle-label">괄호 해설 숨기기</span>
+        </button>
+      </div>
+
+      <!-- 트랙 선택 탭 -->
+      <div class="flex flex-wrap gap-2 mb-6">
+        <button
+          type="button"
+          data-track="mrk"
+          class="track-tab px-5 py-2.5 rounded-xl text-sm font-bold transition bg-gradient-to-r from-gold-600 to-gold-400 text-noir-950 shadow-md shadow-gold-500/20"
+        >
+          노래1) LouiVs Kim – Mr.K
+        </button>
+        <button
+          type="button"
+          data-track="felicia"
+          class="track-tab px-5 py-2.5 rounded-xl text-sm font-bold transition border border-white/10 bg-noir-800 text-neutral-300 hover:border-gold-500/40 hover:text-gold-300"
+        >
+          노래2) LouiVs Kim – Bye Felicia
+        </button>
+      </div>
+
+      <!-- 가사 뷰어 -->
+      <div id="lyrics-viewer" class="glass-noir rounded-3xl p-6 sm:p-10">
+        <!-- JS로 렌더링 -->
+      </div>
+    </section>
+
+    <!-- ==================== 섹션 3: 소설 ==================== -->
+    <section id="novel" class="scroll-mt-24">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2 mb-8 border-b border-gold-500/15 pb-4">
+        <div>
+          <span class="font-display text-xs tracking-[0.25em] text-gold-400 uppercase">Section 03</span>
+          <h2 class="text-2xl sm:text-3xl font-black text-white mt-1">소설 <span class="font-display text-lg text-neutral-500 font-semibold ml-1">FM PROJECT : Mr.K의 모험</span></h2>
+        </div>
+        <p class="text-xs text-neutral-400">1편 ~ 5편 및 최종 인터뷰 전체</p>
+      </div>
+
+      <!-- 챕터 선택 버튼 -->
+      <div class="flex flex-wrap gap-2 mb-6" id="chapter-buttons">
+        <!-- JS로 렌더링 -->
+      </div>
+
+      <!-- 소설 본문 뷰어 -->
+      <div id="novel-viewer" class="glass-noir rounded-3xl p-6 sm:p-10 md:p-12">
+        <!-- JS로 렌더링 -->
+      </div>
+    </section>
+  </main>
+
+  <!-- 푸터 -->
+  <footer class="border-t border-gold-500/15 bg-noir-950/90 py-10 mt-16">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-neutral-500">
+      <div class="font-display tracking-widest text-gold-400/80 uppercase">LouiVs Kim (Mr.K) • Official Fan Archive</div>
+      <div>Chicago GD / BD • Find Mother Project (FM Project)</div>
+    </div>
+  </footer>
+
+  <script>
+    // ==================== 1. 타임라인 데이터 ====================
+    const timelineData = [
+      { age: "3살", text: "엄마와 아빠는 이혼" },
+      { age: "4살", text: "엄마는 미국 시카고에 버림. 어느날 GD 출신인 한 남자가 나를 키움" },
+      { age: "7살", text: "싸움과 수금을 배움" },
+      { age: "9살", text: "날 키운 남자가 감옥에 감. 나는 자연스럽게 GD에 들어가 이쁨을 받으며 자라옴" },
+      { age: "12살", text: "경찰의 완벽한 계획에 당해 4년 동안 감옥에 감" },
+      { age: "16살", text: "출소해 다시 GD 활동을 함" },
+      { age: "17살", text: "GD 몰래 BD와 동맹을 맺음" },
+      { age: "19살", text: "GD의 대표 갱스터가 됨" },
+      { age: "20살", text: "BD의 대표 갱스터가 됨" },
+      { age: "22살", text: "시카고의 유명인사가 됨" },
+      { age: "23살", text: "엄마를 찾으러 한국어를 배움" },
+      {
+        age: "25살",
+        text: "한국어를 다 배우고 한국으로 옴. Find Mother Project를 실시해 FM project로 동료를 데리고 엄마를 찾으러 감. FM project라는 한 프로그램에 나타나 한국에 유명해져 엄마를 찾을려 함."
+      }
+    ];
+
+    // ==================== 2. 노래 데이터 (원문 전체) ====================
+    const tracksData = {
+      mrk: {
+        title: "LouiVs Kim – Mr.K",
+        badge: "TRACK 01",
+        raw: `[Verse 1]
+PPK in ma OWB
+(쫄?)
+BBL in ma DMs
+(부릅나?)
+내 방에 묻은 피 Tec9
+(전쟁의 흔적이 남아있구만.)
+LBC Snoop Dogg이 날 tag
+(형님이 날 택하셨다. 받들어라.)
+730 it is ma 롤렉스
+(롤렉스 쌈@뽕하잖어.)
+교회에서 쏴 내 uzi
+(예수야 마 니 뜨급나?)
+y’all hoe word
+(창녀들 넘쳐나는데 맞나?)
+크립스 is ma crib
+(C는 내 집이여라.)
+루이 비통 floss
+(루이 비통 마 윤기가 살아났네.)
+it is ma flows
+(이게 내 플로우여.)
+flaws는 nothin’
+(계획이 뭐노?)
+aight, let's get it
+(그냥 마 뛰라.)
+You trippin', man?
+(손모가지 날아가뿐다.)
+그러다 나에게 headshot man
+(그러다 저승사자랑 하이파이브한다.)
+i’m a rich man
+(한 달 된 롤렉스는 개나 줘뿌라.)
+
+[Hook]
+Mr.K woah!!
+(내가 그 Mr.K여라.)
+추운 겨울 날 국뽕 찬 내 K2
+(K2 ㅈ되잖어.)
+K2에 올라 난 케이투
+(산에서 약말고 비타민 쳐먹는거 좀 봐라.)
+방아쇠 당겨 쏴버려 back view
+(방아쇠 당기면 이세카이로 이주하는거여.)
+take1에 놓쳤구
+(첫번째는 미끼여.)
+take2에 K two
+(어이고 미꾸라지새끼가 물었네.)
+take3는 할 필요 없었지
+(세번째 시도는 니 맘대로 해라.)
+take4는 개병신
+(나사 하나 빠진것같은데 진짜 걱정스럽다.)
+take5 buckwild
+(닌 실패작인거여.)
+you that BG
+(닌 내 옆에 낄 그게 아니여.)
+it’s real OG
+(형님 들어가신다.)
+what’s up GD ma homie
+(ㅈ밥아 형님 오셨다.)
+drink a 40
+(와인이 ㅈ된다.)
+질투난 BD yeah
+(부들부들?)
+
+[Verse 2]
+슉.
+슈슉슉 슉슉.
+(니 주먹 다 피해뿐다.)
+you’re shook
+(놀랐나?)
+가라 빨리 old school로
+(그건 늙크크식 랩이고)
+it is ma steelo
+(좀 스@근하나?)
+it is ma steel uh
+(이렇게 은행 터는거여.)
+sell out은 hip-hop에 수치
+(돈 때문에 신념 팔아뿌리면 브라질리언킥이 아니라 부랄칠리언킥이 날라올거여.)
+it is ma Tec9
+(쫄았나?)
+이게 바로 tanqueray
+(영국 술은 처음인가?)
+난 타 봤어 탱크 ayy
+(탱크가 뭔 대수여.)
+백인이 되고 싶은 저 oreo
+(에휴 실패작 니거새끼들)
+MF가 옷상표라는 새끼들은 다 나가
+(진짜 걱정된다니깐?)
+mother fucker wack MCs 
+(실패작 래퍼새끼들 ㅉㅉ)
+mother fucker wack mobbing
+(실패작 갱스터들 내 아래로 들어라가.)
+
+[Hook]
+Mr.K woah!!
+(마 니 지금 가랑이에 물 떨어진다.)
+추운 겨울 날 국뽕 찬 내 K2
+(K2이게 Korean에 2번째 한류 아니여라?)
+K2에 올라 난 케이투
+(산에 올라서 비타민 쳐먹나?)
+방아쇠 당겨 쏴버려 back view
+(손 까닥하면 1인칭이 아니라 3인칭이 될것이여.)
+take1에 놓쳤구
+(미끼라고)
+take2에 K two
+(한류가 흐른다.)
+take3는 할 필요 없었지
+(맘대로 하라고)
+take4는 개병신
+(아니 진짜 정신병원 가라고 걱정된다 안했나?)
+take5 buckwild
+(이 새끼 AI네.)
+you that BG
+(좀 수련하고 와라.)
+it’s real OG
+(진짜 오리지널 갱스터여.)
+what’s up GD ma homie
+(어이 GD 나의 형제여.)
+drink a 40
+(와인은 집어 던지뿌라.)
+질투난 BD yeah
+(바들바들 떨리지 아주?)
+
+[Verse 3]
+no diggity
+(의심하나?)
+루이 비통 jiggy
+(루이 비통 간지 나지 않나?)
+nigga is ma homie
+(니가 no 니거면 나가.)
+내 출신은 PJ’s
+(그지 새끼들 다니는 곳에 내가 다녔다니.)
+팟 팟 터져 내 pot
+(대마에 취ㅎ...장풍!!)
+팽팽한 내 PPK phat
+(내 총 뒤지게 ㅈ되지 않나?)
+represent GD
+(내가 갱스터의 왕이여라.)
+roll with the voltron crew
+(ㅈ밥 패커리랑 같이 다니는기가?)
+raw, raw한 내 flow
+(no cap이여라.)
+nah mean?
+(니 내 말 뜻 이해했나?)
+sho 'nuff
+(그렇겠지.)
+no 187
+(무차별 살인은 하지마라.)
+shawty들이 좋아하네 내 루이 비통
+(그지 새끼들이 막 달라붙는다. ㅈ되부렸다.)
+그들의 hype
+(이게 니 영원한 꿈이면 줄게.)
+it is mine
+(이루어졌네?)
+
+[Outro]
+다리 밑으로 들어가는 내 boo
+(걱걱걱)
+니가 가늠할 수 없는 내 부
+(제2의 일론머스크다 이말이여.)
+단숨에 재껴 po-po
+(하늘에서 정의가 빛받친다 야 이 짭새야!!!!!!!!)
+호호 웃는 hoe, hoe 
+(창녀가 누구 맘대로 웃냐.)
+내 머리 위에 kangol
+(내 모자 ㅈ되부린다.)
+다들 나에게 다 환호
+(박수나 치라 가시나야.)`
+      },
+      felicia: {
+        title: "LouiVs Kim – Bye Felicia",
+        badge: "TRACK 02",
+        raw: `[Verse 1]
+let's go
+(넌 뒤졌다.)
+look at me walkin’
+(형이 걷는 것 좀 봐.)
+smoke on my lip,
+(담배 입에 물고)
+lookin' too slick
+(스@근하잖어.)
+fucking pussy bro
+(가시나야.)
+pussy들이 넘쳐나지
+(여자가 막 들러붙어.)
+busta 하나의 트릭
+(착한 척해야 살아남지.)
+hear my flow, they ask,
+(내 플로우를 듣고 아가리를 여네.)
+"Was that dope?“
+(개ㅈ된다.)
+랩을 듣고 뱉지 감탄사 홉
+(내 랩 듣고 거품 물고 쳐 쓰러지네.)
+think about it
+(생각 못하냐?)
+it's not movie
+(이건 대본이 짜져 있는게 아니야.)
+던지는 money to me bro
+(돈이나 던지라.)
+
+[Hook]
+bye, felicia
+(끄지라.)
+it is my good idea
+(내 말은 곧 신의 부름이다.)
+here is my area
+(깝치지 마라.)
+yeah i'm 187
+(나 개 ㅈ되잖아.)
+69만 들으면 코 벌렁벌렁
+(섹스라는 말만 들으면)
+거리는 새키들 썩 꺼지래이
+(눈까리 돌아가는 새끼들 내 눈에 보이면 니 이름이 3번 불려지게 될거여.)
+배신하면 사회에 도태
+(배신하면 뒤져.)
+나 정말 사회생활 못해
+(소시오패스야.)
+근데 조까라
+(어찌라고 가시나야.)
+404 되기 싫으면
+(세상에 지워지기 싫으면)
+썩 꺼지래이
+(바짓가랑이 붙잡고 염병 떨지 마라.)
+기세로 몰아붙이면
+(힘만 드러내는 새끼들)
+썩 꺼지래이
+(때리 치아라.)
+OG는 saggin'이 basic bro
+(진짜 갱스터는 새깅이 기본이여.)
+
+[Verse 2]
+let's go
+(딱 대.)
+look at me walkin’
+(내 걷는 것 좀 봐라.)
+smoke on my lip,
+(입에 담배 물고)
+lookin' too slick
+(ㅈ되잖아.)
+fucking pussy bro
+(가시나야.)
+나이트클럽이 mine
+(이게 인생이여라.)
+내 brain이 파인
+(뇌 빼고)
+그냥 노는거야
+(날뛰라.)
+내 그림자 밟으면
+(내 옷 깃털 하나 건드리면)
+kill you
+(지금쯤 지옥에서 뺑뺑이 돌릴 것이여.)
+fuck you
+(조까라 마.)
+pussy bitch bro
+(가시나야 너 좀 미칬나.)
+
+[Verse 3]
+starting over
+(다시 들어간다.)
+look at me walkin’
+(형님 나가신다.)
+smoke on my lip,
+(아우라가 워매)
+lookin' too slick
+(마 ㅈ된다 아이가.)
+fucking pussy bro
+(가시나야 안그렇나?)
+uzi in my OWB
+(니 지금 쫄았나?)
+스타킹 좋아하는 오타쿠
+(스타킹이 뭔 대수고?)
+씹덕 woah
+(개씹덕새끼가 장난하나?)
+썩 꺼지래이
+(그렇게 살다가 케찹 번지르르하게 된다.)
+뚜뚜루 뚜뚜
+(염병을 떠네.)
+아기 상어 듣는 baby 
+(말라뿐 새끼들)
+썩 꺼지래이
+(말이 필요없다. 뒤지라 마.)
+
+[Hook]
+bye, felicia
+(끄지라.)
+it is my good idea
+(내가 곧 예수다.)
+here is my area
+(여기는 때려 치삐라.)
+yeah i'm 187
+(마 내 ㅈ된다.)
+69만 들으면 코 벌렁벌렁
+(PC주의)
+거리는 새키들 썩 꺼지래이
+(마 뜨겁나?)
+배신하면 사회에 도태
+(내 옆에 꽉 붙으라.)
+나 정말 사회생활 못해
+(인생 ㅈ되부렸다..)
+근데 조까라
+(마 입꼬리 씰룩씰룩 거리네.)
+404 되기 싫으면
+(히키코모리 되기 싫으면.)
+썩 꺼지래이
+(앞으로만 가라.)
+기세로 몰아붙이면
+(힘만 내세우면)
+썩 꺼지래이
+(나처럼 되뿐다.)
+OG는 saggin'이 basic bro
+(새깅한 갱스터는 길거리에 놓있다.)
+fuck you big3 uh
+(랩 잘한다고 깝치는 새끼들 마 이젠 뒤지뿐네.)
+uh uh uh
+fuck you bro
+(아야 끄지라.)`
+      }
+    };
+
+    // ==================== 3. 소설 데이터 (원문 전체) ====================
+    const chaptersData = [
+      {
+        id: "ch1",
+        label: "1편",
+        title: "1편. 한국에 온 갱스터",
+        content: `2026년, 대한민국 인천국제공항.
+수많은 사람들이 오가는 공항 한가운데, 검은색 루이 비통 가방을 든 남자가 나타났다.
+루이 비통 재킷에 캉골 모자, 선글라스까지 착용한 남자.
+그의 이름은 LouiVs Kim.
+미국 시카고에서 이름을 날린 전설적인 갱스터이자 GD와 BD의 대표 갱스터였다.
+그는 한국에 도착하자마자 주변을 둘러봤다.
+"Wow... Korea."
+그때 그의 옆으로 한 남자가 다가왔다.
+"안녕하세요! LouiVs Kim 씨 맞으시죠?"
+"Yeah. Who are you?"
+"저는 FM Project 담당 PD입니다. 앞으로 Mr.K 씨의 한국 생활과 어머니를 찾는 과정을 촬영할 예정입니다."
+"아~ PD? Nice to meet you."
+PD는 카메라를 향해 말했다.
+"여러분! 오늘부터 시작되는 특별한 프로젝트! 미국 시카고의 전설적인 갱스터가 한국에서 자신의 어머니를 찾습니다!"
+LouiVs Kim은 선글라스를 벗었다.
+"내가 한국에 온 이유는 하나야."
+"그게 뭔가요?"
+"My mother."
+그는 잠시 하늘을 바라봤다.
+"어렸을 때 나를 버렸다고 생각했어. 하지만 이제는 알고 싶어. 왜 그랬는지."
+PD가 고개를 끄덕였다.
+"그럼 바로 첫 번째 장소로 이동하겠습니다!"
+"Let's go!"`
+      },
+      {
+        id: "ch2",
+        label: "2편",
+        title: "2편. 엄마를 찾아서",
+        content: `서울의 한 카페.
+PD와 LouiVs Kim, 그리고 제작진들이 모여 있었다.
+테이블 위에는 어머니의 과거 사진과 몇 가지 정보가 놓여 있었다.
+"Mr.K 씨, 저희가 조사한 결과 어머니로 추정되는 분이 서울에 거주했다는 기록을 찾았습니다."
+"Really?"
+"네. 오늘은 그분과 관련된 장소 세 곳을 방문할 예정입니다."
+"Okay. But first..."
+LouiVs Kim은 휴대전화를 꺼냈다.
+"Where is sauna?"
+"...네?"
+"Sauna. 목욕탕. I need shower."
+"아니, 지금 어머니를 찾으러 가야 하는데요?"
+"Bro. I need to relax."
+결국 제작진은 근처 사우나로 향했다.
+사우나에 도착한 LouiVs Kim은 옷을 갈아입고 탕에 들어갔다.
+"Ahhhh... Korea is good."
+PD는 카메라를 들고 그를 촬영했다.
+"Mr.K 씨, 지금 어머니를 찾는 중요한 상황입니다."
+"PD, relax. Mother can wait."
+그는 식혜를 마시며 웃었다.
+"한국 음식도 good."
+한편, 제작진이 조사했던 첫 번째 장소에는 어머니로 추정되는 여성이 실제로 방문했다가 이미 떠난 상태였다.
+하지만 LouiVs Kim은 그 사실을 전혀 모르고 있었다.`
+      },
+      {
+        id: "ch3",
+        label: "3편",
+        title: "3편. 마지막 기회",
+        content: `다음 날.
+PD는 LouiVs Kim을 깨우기 위해 호텔 방으로 찾아갔다.
+"Mr.K! 일어나세요!"
+"Five minutes..."
+"오늘은 어머니를 찾을 수 있는 중요한 날입니다!"
+"Okay, okay."
+그렇게 두 사람은 다시 출발했다.
+첫 번째 목적지는 롯데월드였다.
+"PD! Look!"
+LouiVs Kim은 롯데월드 입구를 가리켰다.
+"Amusement park!"
+"아니, 여기는 어머니를 찾으러 온 곳이잖아요!"
+"One ride. Just one."
+결국 그는 놀이기구를 타기 시작했다.
+"AAAAAAAHHHHH!"
+PD는 카메라를 들고 멍하니 바라봤다.
+"이게 대체 무슨 프로그램이야..."
+몇 시간 뒤.
+이번에는 사격장에 도착했다.
+LouiVs Kim은 사격장 안을 둘러봤다.
+"Wow. Nice place."
+"Mr.K 씨, 이제 진짜 마지막입니다. 어머니와 관련된 장소로 가야 합니다."
+"Okay, PD. Let's go."
+그제야 두 사람은 마지막으로 조사된 장소에 도착했다.
+그러나 이미 늦었다.
+PD가 현장 관계자에게 물었다.
+"혹시 오늘 어떤 여성분이 방문하셨나요?"
+"아, 네. 조금 전에 오셨다가 가셨습니다."
+"혹시 어디로 가셨는지 아시나요?"
+"그건 잘 모르겠네요."
+PD는 천천히 LouiVs Kim을 바라봤다.
+"...Mr.K."
+"Yeah?"
+"다음부터는 어머니 찾는 일에 집중해주세요."
+"Okay..."
+그는 고개를 숙였다.
+"Sorry, Mom."`
+      },
+      {
+        id: "ch4",
+        label: "4편",
+        title: "4편. 마지막 장소",
+        content: `며칠 뒤.
+제작진 사무실.
+PD는 새로운 정보를 확인하고 있었다.
+"Mr.K 씨! 드디어 찾았습니다!"
+LouiVs Kim이 자리에서 일어났다.
+"Where?"
+"어머니가 마지막으로 목격된 장소입니다. 이번에는 정말 확실한 정보입니다."
+"Let's go. Now."
+이번에는 달랐다.
+LouiVs Kim은 검은색 정장을 입고 캉골 모자를 썼다.
+그리고 자신의 보디가드 두 명을 데리고 나타났다.
+첫 번째 보디가드의 이름은 마이크.
+두 번째 보디가드의 이름은 제이슨.
+"Mr.K, 준비됐습니다."
+"Good. PD, let's move."
+세 사람과 PD는 검은색 차량에 올라탔다.
+한참을 달려 도착한 곳은 서울 외곽의 오래된 건물이었다.
+주변에는 사람이 거의 없었다.
+"여기가 맞나요?"
+PD가 휴대전화를 확인했다.
+"네. 정보상으로는 이 건물 안쪽에 어머니가 계실 가능성이 높습니다."
+LouiVs Kim은 주변을 살폈다.
+"Something wrong..."
+그 순간이었다.
+건물 주변에서 정체를 알 수 없는 사람들이 나타났다.
+"누구냐!"
+마이크가 외쳤다.
+곧이어 소란이 벌어졌다.
+"Mr.K! 뒤로 물러나십시오!"
+"PD! Get down!"
+LouiVs Kim과 보디가드들은 서로를 지키며 건물 안으로 들어갔다.
+하지만 상대 세력의 인원은 예상보다 많았다.
+결국 세 사람은 흩어졌고, PD는 LouiVs Kim과 떨어지게 됐다.
+"Mr.K!"
+PD의 목소리가 멀어졌다.
+얼마 후.
+LouiVs Kim은 정신을 차리고 주변을 둘러봤다.
+어두운 창고였다.
+손에는 힘이 들어가지 않았고 주변에는 낯선 사람들이 서 있었다.
+"Welcome, Mr.K."
+앞에 서 있던 남자가 말했다.
+"Who are you?"
+"우리가 누군지는 중요하지 않아."
+남자가 웃었다.
+"네가 찾는 사람에 대해 이야기해 보자고."
+LouiVs Kim은 고개를 들었다.
+그때였다.
+창고 구석에 누군가 쓰러져 있는 모습이 보였다.
+낡은 옷을 입은 중년 여성.
+그의 시선이 멈췄다.
+"...No."
+그는 천천히 여성을 바라봤다.
+"Mom...?"
+어릴 적 희미하게 기억하던 얼굴.
+수십 년 동안 찾아 헤맸던 얼굴이었다.
+LouiVs Kim의 눈빛이 흔들렸다.
+"엄마..."
+그의 목소리가 작게 떨렸다.
+그 순간 화면이 어두워졌다.`
+      },
+      {
+        id: "ch5",
+        label: "5편",
+        title: "5편. Mr.K",
+        content: `어두운 창고.
+LouiVs Kim은 바닥에 쓰러진 어머니를 바라보고 있었다.
+그의 표정은 굳어 있었다.
+"Hey..."
+그는 주변의 사람들을 바라봤다.
+"Don't touch my mother."
+상대 세력의 남자가 웃었다.
+"네가 여기서 뭘 할 수 있는데?"
+그때 창고 반대편에서 목소리가 들렸다.
+"Mr.K!"
+마이크와 제이슨이었다.
+두 사람은 무사히 창고에 도착했다.
+"Sorry, boss. 늦었습니다."
+LouiVs Kim은 천천히 일어섰다.
+"You're late."
+"죄송합니다."
+"괜찮아."
+그는 모자를 고쳐 썼다.
+"Let's finish this."
+상대 세력의 사람들이 달려들었다.
+마이크와 제이슨은 서로를 지키며 상대를 제압하기 시작했다.
+LouiVs Kim 역시 자신에게 다가오는 사람들을 차례로 제압했다.
+한 명.
+두 명.
+세 명.
+창고 안의 소란은 점점 커졌다.
+그때였다.
+PD가 한쪽에서 카메라를 들고 상황을 촬영하고 있었다.
+"여러분! 지금 상황이 굉장히 심각합니다!"
+그 순간 뒤쪽에 있던 남자가 PD를 발견했다.
+"야!"
+"어?"
+남자가 PD를 밀치고 공격했다.
+"으악!"
+PD는 바닥에 쓰러졌고 그대로 정신을 잃었다.
+"PD!"
+LouiVs Kim이 소리쳤다.
+그는 PD의 상태를 확인하고 다시 상대를 바라봤다.
+"Bad choice."
+잠시 후.
+마지막으로 남아 있던 상대 세력의 사람까지 제압됐다.
+창고 안은 조용해졌다.
+마이크가 주변을 확인했다.
+"Boss. 끝났습니다."
+제이슨도 고개를 끄덕였다.
+LouiVs Kim은 곧바로 어머니에게 달려갔다.
+"Mom..."
+그는 어머니의 상태를 확인했다.
+그리고 PD에게도 다가갔다.
+"PD. Wake up."
+하지만 PD는 대답하지 않았다.
+"제이슨. 구급차 불러."
+"알겠습니다!"
+잠시 뒤.
+구급대원들이 창고에 도착했다.
+LouiVs Kim은 어머니와 PD가 구급차에 실리는 모습을 지켜봤다.
+"Please... be okay."
+
+몇 시간 뒤. 병원
+병원 복도.
+LouiVs Kim은 의자에 앉아 있었다.
+마이크와 제이슨도 옆에 서 있었다.
+잠시 후 의사가 다가왔다.
+"환자분들은 다행히 큰 고비를 넘겼습니다. 안정을 취하면 회복하실 수 있을 겁니다."
+LouiVs Kim은 고개를 숙였다.
+"Thank you, doctor."
+얼마 뒤.
+어머니가 입원한 병실.
+LouiVs Kim은 천천히 문을 열었다.
+침대에는 어머니가 누워 있었다.
+그는 침대 옆 의자에 앉았다.
+"...Mom."
+어머니가 천천히 눈을 떴다.
+그리고 자신의 앞에 앉아 있는 남자를 바라봤다.
+"누구..."
+LouiVs Kim은 잠시 말을 잇지 못했다.
+그는 모자를 벗어 테이블 위에 내려놓았다.
+"나야."
+"..."
+"엄마 아들."
+어머니의 눈이 커졌다.
+"설마..."
+LouiVs Kim은 고개를 끄덕였다.
+"Yeah. It's me."
+어머니의 눈가에 눈물이 맺혔다.
+"정말... 살아 있었구나..."
+"엄마를 찾으려고 왔어."
+그는 어머니의 손을 조심스럽게 잡았다.
+"왜 나를 떠났어?"
+어머니는 한동안 아무 말도 하지 못했다.
+"...미안해."
+LouiVs Kim은 고개를 숙였다.
+"나 정말 오래 기다렸어."
+그때 병실 문이 열렸다.
+"으으..."
+PD였다.
+머리에 붕대를 감은 채 병실로 들어왔다.
+"Mr.K..."
+LouiVs Kim은 PD를 바라봤다.
+"PD! You're alive!"
+"제가... 마지막 장면은 찍었나요?"
+LouiVs Kim은 웃으며 대답했다.
+"Yeah. Mission complete."
+PD는 카메라를 바라봤다.
+"여러분... 드디어 성공했습니다."
+그는 어머니와 LouiVs Kim을 번갈아 바라봤다.
+"FM Project. 어머니 찾기 프로젝트. 오늘부로 종료하겠습니다."
+LouiVs Kim은 어머니를 바라봤다.
+"Mom, I'm home."
+어머니는 그의 손을 꼭 잡았다.
+"그래... 어서 와."`
+      },
+      {
+        id: "interview",
+        label: "최종 인터뷰",
+        title: "FM PROJECT 최종 인터뷰",
+        content: `PD: Mr.K 씨, 한국에 와서 어머니를 찾으셨는데 소감이 어떠신가요?
+LouiVs Kim:
+"시카고에서 나는 유명했어. GD에서도, BD에서도."
+"돈도 있었고, 사람들도 있었고, 나를 무서워하는 사람들도 있었지."
+"근데 내가 진짜 원했던 건 그런 게 아니었어."
+"그냥 엄마를 한 번 만나고 싶었어."
+PD: 이제 앞으로는 어떻게 하실 건가요?
+LouiVs Kim:
+"First, stay with my mother."
+"그리고..."
+그는 자신의 캉골 모자를 집어 들었다.
+"Maybe... 롯데월드 다시 가야지."
+PD: 또요?!
+LouiVs Kim:
+"Bro. I didn't finish all the rides."
+PD: 아 진짜...
+두 사람은 웃었다.
+화면이 천천히 어두워졌다.`
+      }
+    ];
+
+    // ==================== 렌더링 함수 ====================
+    function renderTimeline() {
+      const container = document.getElementById("timeline-container");
+      container.innerHTML = timelineData
+        .map(
+          (item) => `
+          <div class="relative pl-6 sm:pl-8">
+            <span class="absolute -left-[7px] top-1.5 w-3.5 h-3.5 rounded-full bg-noir-950 border-2 border-gold-400 shadow-[0_0_10px_rgba(226,183,85,0.45)]"></span>
+            <div class="flex flex-col sm:flex-row sm:items-baseline gap-1 sm:gap-4">
+              <span class="inline-block w-16 shrink-0 font-display font-bold text-gold-400 text-sm tracking-wide">${item.age}</span>
+              <p class="text-neutral-200 text-sm sm:text-base leading-relaxed">${item.text}</p>
+            </div>
+          </div>
+        `
+        )
+        .join("");
+    }
+
+    function escapeHtml(str) {
+      return str
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;");
+    }
+
+    function renderTrack(trackKey) {
+      const track = tracksData[trackKey];
+      const viewer = document.getElementById("lyrics-viewer");
+      const lines = track.raw.split("\n");
+
+      const bodyHtml = lines
+        .map((line) => {
+          const trimmed = line.trim();
+          if (trimmed === "") {
+            return `<div class="h-4"></div>`;
+          }
+          if (/^\[.*\]$/.test(trimmed)) {
+            return `
+              <div class="mt-6 mb-3 first:mt-0">
+                <span class="inline-block font-display text-xs sm:text-sm tracking-[0.2em] uppercase text-gold-400 border-b border-gold-500/40 pb-1">
+                  ${escapeHtml(trimmed)}
+                </span>
+              </div>
+            `;
+          }
+          if (trimmed.startsWith("(") && trimmed.endsWith(")")) {
+            return `<div class="lyric-note text-xs sm:text-sm text-gold-300/80 pl-3 border-l border-gold-500/25 mb-2 font-light">${escapeHtml(line)}</div>`;
+          }
+          return `<div class="text-neutral-100 text-sm sm:text-base font-medium leading-relaxed">${escapeHtml(line)}</div>`;
+        })
+        .join("");
+
+      viewer.innerHTML = `
+        <div class="fade-in">
+          <div class="flex flex-wrap items-center justify-between gap-2 pb-6 mb-6 border-b border-white/10">
+            <div>
+              <span class="text-[11px] font-display tracking-[0.25em] text-gold-400 uppercase">${track.badge}</span>
+              <h3 class="text-xl sm:text-2xl font-black text-white mt-1">${track.title}</h3>
+            </div>
+            <span class="text-xs px-3 py-1 rounded-full border border-gold-500/30 bg-gold-500/10 text-gold-300">FULL LYRICS</span>
+          </div>
+          <div class="max-w-3xl space-y-0.5">${bodyHtml}</div>
+        </div>
+      `;
+    }
+
+    function renderChapterButtons(activeId) {
+      const container = document.getElementById("chapter-buttons");
+      const buttons = [
+        ...chaptersData.map((ch) => ({ id: ch.id, label: ch.label })),
+        { id: "all", label: "전체 보기" }
+      ];
+
+      container.innerHTML = buttons
+        .map((btn) => {
+          const isActive = btn.id === activeId;
+          const classes = isActive
+            ? "bg-gradient-to-r from-gold-600 to-gold-400 text-noir-950 shadow-md shadow-gold-500/20"
+            : "border border-white/10 bg-noir-800 text-neutral-300 hover:border-gold-500/40 hover:text-gold-300";
+          return `
+            <button
+              type="button"
+              data-chapter="${btn.id}"
+              class="chapter-tab px-4 py-2 rounded-xl text-xs sm:text-sm font-bold transition ${classes}"
+            >
+              ${btn.label}
+            </button>
+          `;
+        })
+        .join("");
+
+      container.querySelectorAll(".chapter-tab").forEach((el) => {
+        el.addEventListener("click", () => {
+          const chId = el.getAttribute("data-chapter");
+          renderChapterButtons(chId);
+          renderNovel(chId);
+        });
+      });
+    }
+
+    function renderNovel(chapterId) {
+      const viewer = document.getElementById("novel-viewer");
+      const list =
+        chapterId === "all"
+          ? chaptersData
+          : chaptersData.filter((c) => c.id === chapterId);
+
+      viewer.innerHTML = list
+        .map((ch, idx) => {
+          const paragraphs = ch.content
+            .split("\n")
+            .map((line) => {
+              if (line.trim() === "") return `<div class="h-4"></div>`;
+              return `<p class="font-serif text-neutral-200 text-[15px] sm:text-[17px] leading-[1.9] tracking-tight">${escapeHtml(line)}</p>`;
+            })
+            .join("");
+
+          const divider =
+            idx > 0
+              ? `<div class="my-12 border-t border-gold-500/20 pt-10"></div>`
+              : "";
+
+          return `
+            <article class="fade-in ${idx > 0 ? "" : ""}">
+              ${divider}
+              <header class="mb-6">
+                <span class="font-display text-[11px] tracking-[0.25em] text-gold-400 uppercase">FM PROJECT</span>
+                <h3 class="text-xl sm:text-2xl font-bold text-white mt-1 font-serif">${ch.title}</h3>
+              </header>
+              <div class="max-w-3xl space-y-2.5">${paragraphs}</div>
+            </article>
+          `;
+        })
+        .join("");
+    }
+
+    // ==================== 초기화 및 이벤트 ====================
+    document.addEventListener("DOMContentLoaded", () => {
+      renderTimeline();
+      renderTrack("mrk");
+      renderChapterButtons("ch1");
+      renderNovel("ch1");
+
+      // 트랙 탭 전환
+      document.querySelectorAll(".track-tab").forEach((tab) => {
+        tab.addEventListener("click", () => {
+          const key = tab.getAttribute("data-track");
+          document.querySelectorAll(".track-tab").forEach((t) => {
+            t.className =
+              "track-tab px-5 py-2.5 rounded-xl text-sm font-bold transition border border-white/10 bg-noir-800 text-neutral-300 hover:border-gold-500/40 hover:text-gold-300";
+          });
+          tab.className =
+            "track-tab px-5 py-2.5 rounded-xl text-sm font-bold transition bg-gradient-to-r from-gold-600 to-gold-400 text-noir-950 shadow-md shadow-gold-500/20";
+          renderTrack(key);
+        });
+      });
+
+      // 괄호 해설 보이기/숨기기 토글
+      const toggleBtn = document.getElementById("toggle-annotations-btn");
+      const toggleLabel = document.getElementById("toggle-label");
+      const toggleDot = document.getElementById("toggle-dot");
+      const lyricsViewer = document.getElementById("lyrics-viewer");
+      let showNotes = true;
+
+      toggleBtn.addEventListener("click", () => {
+        showNotes = !showNotes;
+        lyricsViewer.classList.toggle("hide-annotations", !showNotes);
+        toggleLabel.textContent = showNotes ? "괄호 해설 숨기기" : "괄호 해설 보이기";
+        toggleDot.className = showNotes
+          ? "w-2 h-2 rounded-full bg-gold-400"
+          : "w-2 h-2 rounded-full bg-neutral-500";
+      });
+    });
+  </script>
+</body>
+</html>
